@@ -1,1 +1,1 @@
-![SRMC logo](../tree/master/static/images/SRMC-logo.svg)
+![SRMC logo](https://github.com/BlaiseRitchie/SeattleMahjong/tree/master/static/images/SRMC-logo.svg)
