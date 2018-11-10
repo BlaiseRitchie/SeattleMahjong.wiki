@@ -1,1 +1,1 @@
-![SRMC logo](https://github.com/BlaiseRitchie/SeattleMahjong/blob/master/static/images/SRMC-logo.svg | width=150)
+<img src="https://github.com/BlaiseRitchie/SeattleMahjong/blob/master/static/images/SRMC-logo.svg" alt="SRMC logo" width="150">
