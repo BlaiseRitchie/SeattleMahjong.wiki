@@ -1,1 +1,1 @@
-![SRMC logo](../static/images/SRMC-logo.svg)
+![SRMC logo](../tree/master/static/images/SRMC-logo.svg)
